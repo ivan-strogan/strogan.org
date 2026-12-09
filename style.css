@@ -514,6 +514,10 @@ footer p {
   .bento.three {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .focus {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (max-width: 700px) {
@@ -524,7 +528,9 @@ footer p {
   }
 
   .photo {
-    max-width: 320px;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
   }
 
   .nav span {
@@ -532,11 +538,12 @@ footer p {
   }
 
   .focus {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 
-  .focus li:first-child {
-    grid-column: 1 / -1;
+  .tile h3.headline,
+  .tile.wide h3.headline {
+    font-size: 22px;
   }
 
   .tile {
@@ -582,6 +589,7 @@ footer p {
 @media (max-width: 760px) {
   .caps, .discipline, .cap-detail, .fluency dl div { grid-template-columns: 1fr; gap: 16px; }
   .advisory { padding: 64px 0; }
+  .cap-panels { margin-top: 20px; }
 }
 #cap0:checked ~ .cap-panels .p0 { display: block; }
 #cap0:checked ~ .cap-tabs label[for="cap0"] { color: #fff; border-color: var(--pop); }
