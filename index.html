@@ -1,194 +1,352 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Ivan Strogan, Software Engineer</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ivan Strogan | AI &amp; Data Strategy, Solution Architecture</title>
+    <meta
+      name="description"
+      content="Ivan Strogan helps enterprises turn customer data and AI into working systems: data strategy, solution architecture, identity resolution, Databricks and Snowflake."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://strogan.org/" />
+    <meta property="og:title" content="Ivan Strogan | AI &amp; Data Strategy" />
+    <meta
+      property="og:description"
+      content="Turning customer data and AI into working systems."
+    />
+    <meta property="og:image" content="https://strogan.org/images/headshot-2026.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css?family=Montserrat"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <style>
-      body,
-      h1,
-      h2,
-      h3,
-      h4,
-      h5,
-      h6 {
-        font-family: 'Montserrat', sans-serif;
-      }
-      .is-row-padding img {
-        margin-bottom: 12px;
-      }
-      .bgimg {
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-image: url('images/headshot.jpeg');
-        min-height: 100%;
-        opacity: 0.75;
-      }
-    </style>
   </head>
   <body>
-    <!-- Sidebar with image -->
-    <nav class="is-sidebar is-hide-medium is-hide-small" style="width: 30%">
-      <div class="bgimg"></div>
-      <div class="mask-right"></div>
-    </nav>
+    <div class="hero-band">
+      <nav class="wrap nav">
+        <b>Ivan Strogan</b>
+        <span>
+          <a href="#work">Work</a>
+          <a href="#help">Expertise</a>
+          <a href="#toolkit">Toolkit</a>
+          <a href="#contact">Contact</a>
+        </span>
+      </nav>
 
-    <!-- Page Content -->
-    <div class="is-main is-padding-large" style="margin-left: 30%">
-      <!-- Header -->
-      <header
-        class="is-container is-center"
-        style="padding: 128px 16px"
-        id="home"
-      >
-        <h1 class="is-jumbo"><b>Ivan Strogan</b></h1>
-        <p>Software Engineer</p>
-        <div class="mask-container is-hide-large is-hide-small">
-          <img
-            src="images/headshot.jpeg"
-            class="is-image is-hide-large is-hide-small"
-            style="display: block; width: 60%; margin: auto; opacity: 0.75"
-          />
-          <div class="mask-all-sides-medium is-hide-large is-hide-small"></div>
+      <header class="wrap hero">
+        <div>
+          <p class="eyebrow">AI &amp; Data Strategy · Solution Architecture</p>
+          <h1>
+            I help enterprises turn <em>customer data and AI</em> into working
+            systems.
+          </h1>
+          <p>
+            Often brought in when a program needs a clear strategy and a path to
+            production.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#contact">Get in touch</a>
+            <a class="btn ghost" href="#work">See the work</a>
+          </div>
         </div>
-        <div class="mask-container is-hide-large is-hide-medium">
-          <img
-            src="images/headshot.jpeg"
-            class="is-image is-hide-large is-hide-medium"
-            style="opacity: 0.75"
-          />
-          <div class="mask-all-sides-small is-hide-large is-hide-medium"></div>
+        <div class="photo">
+          <img src="images/headshot-2026.jpeg" alt="Portrait of Ivan Strogan" />
         </div>
       </header>
 
-      <!-- Portfolio Section -->
-      <div class="is-padding-32 is-content" id="portfolio">
-        <h2 class="is-text-grey">My Portfolio</h2>
-        <hr class="is-opacity" />
-
-        <!-- Grid for logos -->
-        <div class="is_grid_3_column" style="margin: 0 -16px">
-          <img src="images/logo_HTML_5.svg" class="is_logo_icon" />
-          <img src="images/logo_CSS_3.svg" class="is_logo_icon" />
-          <img src="images/logo_JS.svg" class="is_logo_icon" />
-
-          <img src="images/logo_Vue.svg" class="is_logo_icon" />
-          <img src="images/logo_ Angular.png" class="is_logo_icon" />
-          <img src="images/logo_Cypress.png" class="is_logo_icon" />
-
-          <img src="images/logo_rails.png" class="is_logo_icon" />
-          <img src="images/logo_rspec.png" class="is_logo_icon" />
-          <img src="images/logo_Postgresql.svg" class="is_logo_icon" />
-
-          <img src="images/logo_AWS.svg" class="is_logo_icon" />
-          <img src="images/logo_DigitalOcean.svg" class="is_logo_icon" />
-          <img src="images/logo_DataDog.png" class="is_logo_icon" />
-
-          <!-- End logos grid -->
-        </div>
-        <!-- End Portfolio Section -->
-      </div>
-
-      <!-- About Section -->
-      <div class="is-content is-justify is-text-grey is-padding-32" id="about">
-        <h2>About</h2>
-        <hr class="is-opacity" />
-        <p>
-          I am a passionate software engineer that pushes the envelope of
-          technology to bring elegant solutions.
-        </p>
-        <h3 class="is-padding-16">My Skills</h3>
-        <p class="is-wide">Back End</p>
-        <div class="is-light-grey">
-          <div
-            class="is-container is-center is-padding-small is-grey"
-            style="width: 95%"
-          >
-            95%
-          </div>
-        </div>
-        <p class="is-wide">Front End</p>
-        <div class="is-light-grey">
-          <div
-            class="is-container is-center is-padding-small is-grey"
-            style="width: 75%"
-          >
-            75%
-          </div>
-        </div>
-        <p class="is-wide">DevOps</p>
-        <div class="is-light-grey">
-          <div
-            class="is-container is-center is-padding-small is-grey"
-            style="width: 80%"
-          >
-            80%
-          </div>
-        </div>
-        <br />
-
-        <!-- End About Section -->
-      </div>
-
-      <!-- Contact Section -->
-      <div
-        class="is-padding-32 is-content is-text-grey"
-        id="contact"
-        style="margin-bottom: 64px"
-      >
-        <h2>Contact Me</h2>
-        <hr class="is-opacity" />
-
-        <div class="is-section">
-          <p>
-            <i class="fa fa-map-marker fa-fw is-xxlarge is-margin-right"></i>
-            Edmonton Alberta, Canada
-          </p>
-          <p>
-            <i class="fa fa-envelope fa-fw is-xxlarge is-margin-right"> </i>
-            Email: inquires@strogan.org
-          </p>
-        </div>
-        <!-- End Contact Section -->
-      </div>
-
-      <!-- Footer -->
-      <footer
-        class="is-container is-padding-64 is-light-grey is-center is-opacity is-xlarge"
-        style="margin: -24px"
-      >
-        <i class="fa fa-facebook-official is-hover-opacity"></i>
-        <i class="fa fa-instagram is-hover-opacity"></i>
-        <i class="fa fa-snapchat is-hover-opacity"></i>
-        <i class="fa fa-pinterest-p is-hover-opacity"></i>
-        <i class="fa fa-twitter is-hover-opacity"></i>
-        <i class="fa fa-linkedin is-hover-opacity"></i>
-        <!-- End footer -->
-      </footer>
-
-      <!-- END PAGE CONTENT -->
+      <ul class="wrap focus" aria-label="What I do">
+        <li>
+          <b>AI &amp; data strategy</b>
+          Roadmaps and governance that take AI from pilot to production
+        </li>
+        <li><b>Solution architecture</b> Platforms designed to be run</li>
+        <li>
+          <b>Customer data &amp; identity</b> CDPs, identity resolution and
+          activation
+        </li>
+        <li>
+          <b>Hands-on engineering</b> Python, PySpark, Databricks and Snowflake
+        </li>
+      </ul>
     </div>
 
-    <script>
-      // Open and close sidebar
-      function openNav() {
-        document.getElementById('mySidebar').style.width = '60%';
-        document.getElementById('mySidebar').style.display = 'block';
-      }
+    <main class="wrap">
+      <section id="work">
+        <h2>Selected work</h2>
+        <p class="intro">
+          Strategy for major brands, backed by hands-on architecture and code.
+        </p>
 
-      function closeNav() {
-        document.getElementById('mySidebar').style.display = 'none';
-      }
-    </script>
+        <div class="bento">
+          <article class="tile feature wide">
+            <div class="tile-head">
+              <div>
+                <p class="eyebrow">Customer identity · Quick-service restaurant</p>
+                <h3 class="headline">
+                  Architected and led customer identity resolution for a global
+                  restaurant brand, from strategy to daily production
+                </h3>
+                <p class="lead">
+                  As solution architect and workstream lead, I owned the path
+                  from open question to a platform that resolves customer
+                  identity at massive scale.
+                </p>
+              </div>
+              <p class="metric"><b>400M</b> profiles resolved daily</p>
+            </div>
+            <div class="pillars">
+              <div>
+                <h4>Strategy and architecture</h4>
+                <ul class="points">
+                  <li>Authored the identity strategy and options analysis that set the direction</li>
+                  <li>Led a proof of concept matching tens of millions of customers to a third-party identity file</li>
+                  <li>Architected the production lakehouse pipeline on Databricks and Delta Lake</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Hands-on engineering</h4>
+                <ul class="points">
+                  <li>Built the pipeline in Python and PySpark, orchestrated with Airflow DAGs in Microsoft Fabric</li>
+                  <li>Tuned cluster configuration and introduced incremental loading to cut run time</li>
+                  <li>Traced over-merged customer clusters to root cause and restored match quality</li>
+                  <li>Designed CCPA-compliant deletion into the pipeline</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Testing and developer experience</h4>
+                <ul class="points">
+                  <li>Built the first iteration with Databricks Asset Bundles and Databricks pipeline orchestration</li>
+                  <li>Established an automated test suite in Python</li>
+                  <li>Enabled local testing against a remote Databricks cluster to mirror production</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Delivery leadership</h4>
+                <ul class="points">
+                  <li>Owned planning, client reporting and production releases</li>
+                  <li>Hired and onboarded engineers, from job descriptions to technical screens</li>
+                  <li>Mentored the team through written briefs and code reviews</li>
+                </ul>
+              </div>
+            </div>
+            <p class="outcome">
+              A proof of concept became a production capability that runs every
+              day.
+            </p>
+            <ul class="tags">
+              <li>Identity resolution</li>
+              <li>Databricks</li>
+              <li>Python</li>
+              <li>PySpark</li>
+              <li>Delta Lake</li>
+              <li>Databricks Asset Bundles</li>
+              <li>Apache Airflow</li>
+              <li>Microsoft Fabric</li>
+              <li>CCPA</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <p class="eyebrow">CDP RFP · Hospitality</p>
+            <h3 class="headline">
+              Structured and led a composable CDP RFP built around real guest data use cases
+            </h3>
+            <ul class="points">
+              <li>Turned stakeholder requirements and client use cases into clear, prioritized evaluation criteria</li>
+              <li>Designed the weighted scoring model, scorecards and demo scripts so vendors were compared like for like</li>
+              <li>Set criteria for composability on Snowflake, identity resolution, audience building and activation</li>
+              <li>Held vendors to account on security, data residency, integrations and product roadmap</li>
+            </ul>
+            <p class="outcome">
+              Narrowed the field to two vendors for a hands-on proof of concept.
+            </p>
+            <ul class="tags">
+              <li>Composable CDP</li>
+              <li>RFP</li>
+              <li>Vendor evaluation</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <p class="eyebrow">CDP proof of concept · Hospitality</p>
+            <h3 class="headline">
+              Architected the proof of concept that put two CDP vendors to the test
+            </h3>
+            <ul class="points">
+              <li>Produced vendor-specific architecture diagrams showing how each platform would fit the client's environment</li>
+              <li>Modelled entity relationships (ERDs) to bring disparate client tables into a single dataset for vendor testing</li>
+              <li>Defined bidirectional Snowflake data sharing and API data flows</li>
+              <li>Set up SSO with role-based access</li>
+              <li>Wrote the identity resolution strategy and refined the SQL behind it</li>
+            </ul>
+            <p class="outcome">
+              Validated vendor claims on sample data and showed a path to audience activation.
+            </p>
+            <ul class="tags">
+              <li>Snowflake Data Share</li>
+              <li>SQL</li>
+              <li>SSO</li>
+              <li>APIs</li>
+              <li>Identity resolution</li>
+            </ul>
+          </article>
+
+          <article class="tile gold wide">
+            <p class="eyebrow">AI operations · Hospitality</p>
+            <h3 class="headline">
+              Designed an enterprise MLOps framework to accelerate the machine
+              learning lifecycle
+            </h3>
+            <ul class="points">
+              <li>Tailored Databricks MLOps best practices to the organization, with segregated environments and workspaces and enterprise CI/CD</li>
+              <li>Charted a phased roadmap from current ways of working to a reusable ML foundation</li>
+              <li>Anchored it with a maturity assessment, governance model and enablement playbook</li>
+              <li>Co-presented the recommendations to executives</li>
+            </ul>
+            <p class="outcome">
+              The roadmap became the basis for a much larger follow-on Databricks
+              program.
+            </p>
+            <ul class="tags">
+              <li>MLOps</li>
+              <li>Databricks</li>
+              <li>AI governance</li>
+              <li>CI/CD</li>
+              <li>Roadmapping</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <p class="eyebrow">ESP RFP · Hospitality</p>
+            <h3 class="headline">
+              Structured and led an email platform RFP built around guest communication use cases
+            </h3>
+            <ul class="points">
+              <li>Shaped the RFP around how the brand's marketers needed to plan, personalize and send</li>
+              <li>Built weighted scoring and use-case demo scripts covering journeys, personalization, deliverability and consent</li>
+              <li>Set criteria for data integration, security, data residency and product roadmap</li>
+              <li>Facilitated onsite demos and sandbox trials, aligning cross-functional evaluators on scoring</li>
+            </ul>
+            <p class="outcome">
+              A transparent, defensible comparison scored against the brand's own use cases.
+            </p>
+            <ul class="tags">
+              <li>Marketing automation</li>
+              <li>Personalization</li>
+              <li>Deliverability</li>
+              <li>APIs</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <p class="eyebrow">Data architecture · Manufacturing</p>
+            <h3 class="headline">
+              Charted a simpler, scalable data platform for a global manufacturer
+            </h3>
+            <ul class="points">
+              <li>Reviewed hundreds of Matillion jobs to find where loops and parameters could replace repetition</li>
+              <li>Assessed the Snowflake platform for reuse, testing and scale</li>
+              <li>Proposed cutting five warehouse layers to three</li>
+              <li>Laid out native Snowflake transformations and reusable pipeline templates</li>
+            </ul>
+            <p class="outcome">
+              A blueprint for a leaner platform that is easier to reuse and test.
+            </p>
+            <ul class="tags">
+              <li>Snowflake</li>
+              <li>Matillion</li>
+              <li>Data architecture</li>
+            </ul>
+          </article>
+
+          <article class="tile dark wide">
+            <p class="eyebrow">Software engineering · MyServe</p>
+            <h3 class="headline">
+              Full-stack engineering behind a platform that helps large
+              organizations control mobile spend
+            </h3>
+            <ul class="points">
+              <li>Management of phones, computers and mobile plans, plus device procurement</li>
+              <li>Ruby on Rails and PostgreSQL with Vue and Angular front ends</li>
+              <li>CI/CD with GitHub Actions and AWS CodeBuild, running RSpec and Cypress suites in Docker images from Amazon ECR</li>
+              <li>Run on AWS and DigitalOcean, monitored with Datadog</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      </main>
+
+    <div class="advisory" id="help">
+      <div class="wrap">
+        <header class="advisory-head">
+          <p class="eyebrow">What I bring</p>
+          <h2>From AI ambition to operating reality</h2>
+          <p>Strategy is only as good as what an organization can build, run and trust. I work across that whole distance, from the executive question to the production system.</p>
+        </header>
+        <div class="caps">
+          <input type="radio" name="cap" id="cap0" checked><input type="radio" name="cap" id="cap1"><input type="radio" name="cap" id="cap2"><input type="radio" name="cap" id="cap3">
+          <nav class="cap-tabs" aria-label="Capabilities"><label for="cap0">AI &amp; Data Strategy</label><label for="cap1">Platform &amp; Vendor Strategy</label><label for="cap2">Data &amp; AI Architecture</label><label for="cap3">Delivery &amp; Transformation</label></nav>
+          <div class="cap-panels"><article class="cap-panel p0"><h3>Where will AI create value, and what will it take to scale it?</h3><p class="view">Pilots rarely stall on the model. They stall on ownership, governance and the path to production. I design for those from the start.</p><div class="cap-detail"><div><h4>What I deliver</h4><ul><li>Maturity assessment</li><li>AI and ML governance model</li><li>Phased transformation roadmap</li><li>Enablement playbook</li></ul></div><div><h4>In practice</h4><p>Designed an enterprise MLOps framework and roadmap that became the basis for a much larger follow-on program.</p></div></div></article><article class="cap-panel p1"><h3>Which platforms should we commit to, and how do we know they will deliver?</h3><p class="view">A sound selection starts with the business use cases and ends with evidence, not a polished demonstration.</p><div class="cap-detail"><div><h4>What I deliver</h4><ul><li>Use-case and requirements definition</li><li>RFP structure and weighted scoring</li><li>Facilitated vendor evaluation</li><li>Proof-of-concept validation</li></ul></div><div><h4>In practice</h4><p>Led customer data platform and email platform selections for a major hospitality brand.</p></div></div></article><article class="cap-panel p2"><h3>Will it hold at enterprise scale, under real privacy and operating demands?</h3><p class="view">Architecture is a business decision. It sets what an organization can change later, and what that change will cost.</p><div class="cap-detail"><div><h4>What I deliver</h4><ul><li>Target-state architecture</li><li>Customer identity and data models</li><li>Integration and data sharing design</li><li>Privacy by design</li></ul></div><div><h4>In practice</h4><p>Architected identity resolution for a global restaurant brand, running at 400M profiles daily.</p></div></div></article><article class="cap-panel p3"><h3>How do we get from plan to production, or get a stalled program moving again?</h3><p class="view">Momentum comes from a clear scope, visible progress and a team that can carry the work after the consultants leave.</p><div class="cap-detail"><div><h4>What I deliver</h4><ul><li>Workstream leadership</li><li>Program recovery and realignment</li><li>Production release ownership</li><li>Hiring, mentoring and enablement</li></ul></div><div><h4>In practice</h4><p>Joined an off-track engagement mid-flight, realigned it to scope and delivered in full.</p></div></div></article></div>
+        </div>
+        <div class="discipline">
+          <h3>An engineer's discipline</h3>
+          <p>My foundation is in mechanical engineering, controls, and building and asset evaluation and maintenance, including overseeing large Edmonton LRT projects as the client's representative. That work taught me that a solution has to work for the people who use and maintain it, not just on paper. I hold enterprise strategy to the same standard: every recommendation has to be buildable, operable and useful to the people who rely on it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap fluency" id="toolkit">
+      <h2>Technology fluency</h2>
+      <dl><div><dt>AI &amp; machine learning</dt><dd>Claude Code <span>/</span> MLOps <span>/</span> AI-native delivery</dd></div><div><dt>Data platforms</dt><dd>Databricks <span>/</span> Snowflake <span>/</span> Microsoft Fabric <span>/</span> Delta Lake <span>/</span> Databricks Asset Bundles <span>/</span> Matillion <span>/</span> PostgreSQL</dd></div><div><dt>Customer data &amp; engagement</dt><dd>ActionIQ <span>/</span> Amperity <span>/</span> Epsilon <span>/</span> Braze <span>/</span> Iterable</dd></div><div><dt>Engineering</dt><dd>Python <span>/</span> PySpark <span>/</span> SQL <span>/</span> Ruby on Rails <span>/</span> JavaScript <span>/</span> Vue <span>/</span> Angular <span>/</span> RSpec <span>/</span> Cypress</dd></div><div><dt>Cloud &amp; operations</dt><dd>AWS <span>/</span> DigitalOcean <span>/</span> Docker <span>/</span> Amazon ECR <span>/</span> AWS CodeBuild <span>/</span> GitHub Actions <span>/</span> Apache Airflow <span>/</span> Datadog</dd></div></dl>
+    </div>
+
+    <main class="wrap">
+      <section id="credentials">
+        <h2>Credentials</h2>
+        <div class="bento three">
+          <div class="tile cred">
+            <p class="eyebrow">Anthropic</p>
+            <h3>Claude Partner Badge: Claude Code</h3>
+            <p>Issued September 2026 · Expires March 2027</p>
+            <a
+              href="https://www.credly.com/badges/eebe4a8d-5321-4a3b-987c-bc7e3f3fa2d5"
+              target="_blank"
+              rel="noopener"
+              >Verify credential ↗</a
+            >
+          </div>
+          <div class="tile cred">
+            <p class="eyebrow">Snowflake</p>
+            <h3>Snowflake Technical Sales Professional Accreditation</h3>
+            <p>Issued August 2025 · Expires August 2027</p>
+            <a
+              href="https://spnbadges.snowflake.com/d7b1e12a-d6c4-415e-be18-70a754b02eff#acc.MdHUFnlz"
+              target="_blank"
+              rel="noopener"
+              >Verify credential ↗</a
+            >
+          </div>
+          <div class="tile cred">
+            <p class="eyebrow">SpaceXSI</p>
+            <h3>Partner Network Accreditation: Sales Professional</h3>
+            <p>SpaceX Super Intelligence (SpaceXSI)</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Let's talk about your data and AI program</h2>
+        <a class="btn" href="mailto:inquiries@strogan.org"
+          >inquiries@strogan.org</a
+        >
+        <p>Edmonton, Alberta, Canada</p>
+      </div>
+    </footer>
   </body>
 </html>
